@@ -56,12 +56,13 @@ Requirements: `bash`, `git`, and either `gh` or `glab`, authenticated.
 Real* data from a real* team after adopting `yolo-pr`:
 
 ```mermaid
+%%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "#4C78A8, #E45756"}}}}%%
 xychart-beta
-    title "PRs per engineer per month (bars) vs business value (line)"
+    title "PRs per engineer (blue) vs business value (red)"
     x-axis [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
     y-axis "Count" 0 --> 1400
     bar [3, 4, 6, 9, 15, 27, 48, 95, 180, 340, 650, 1300]
-    line [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+    line [150, 150, 150, 150, 150, 150, 150, 150, 150, 150, 150, 150]
 ```
 
 - **Jan-Apr**: engineers writing code by hand, like animals
@@ -70,7 +71,7 @@ xychart-beta
 - **Aug**: someone discovers `yolo-pr`
 - **Dec**: 1,300 PRs per engineer. Promotions all round. The product is unchanged.
 
-The flat line is business value. It is not a rendering bug.
+The flat red line is business value, magnified 30x so it is visible at all. It is not a rendering bug.
 
 <sub>* Not real.</sub>
 
