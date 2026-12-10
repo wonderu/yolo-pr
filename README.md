@@ -51,6 +51,29 @@ SLEEP=0   ./yolo-pr.sh     # for engineers with a quarterly review tomorrow
 
 Requirements: `bash`, `git`, and either `gh` or `glab`, authenticated.
 
+## Results
+
+Real* data from a real* team after adopting `yolo-pr`:
+
+```mermaid
+xychart-beta
+    title "PRs per engineer per month (bars) vs business value (line)"
+    x-axis [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
+    y-axis "Count" 0 --> 1400
+    bar [3, 4, 6, 9, 15, 27, 48, 95, 180, 340, 650, 1300]
+    line [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+```
+
+- **Jan-Apr**: engineers writing code by hand, like animals
+- **May**: AI coding agents rolled out
+- **Jun**: management opens the "PRs merged" dashboard
+- **Aug**: someone discovers `yolo-pr`
+- **Dec**: 1,300 PRs per engineer. Promotions all round. The product is unchanged.
+
+The flat line is business value. It is not a rendering bug.
+
+<sub>* Not real.</sub>
+
 ## Benchmarks
 
 | Era  | Metric          | Tool              | Output per hour |
@@ -75,6 +98,12 @@ gh pr list --search "YOLO in:title" --json number -q '.[].number' \
 This is a joke. Please do not run it on a shared repository unless everyone watching it has a sense of humour and notification filters. Running it against a repository you do not own is not a prank, it is spam.
 
 If your organization measures engineers by PR count, the correct fix is not this script. It is a conversation about outcomes.
+
+## Author
+
+(c) Igor Podsekin aka WondeRu
+
+More on engineering leadership, metrics and why they go wrong: [ТехДир, Telegram channel](https://t.me/cto_podsekin)
 
 ## License
 
